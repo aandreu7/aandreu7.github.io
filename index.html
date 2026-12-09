@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Andreu Plana Joya | Autonomous Driving Research</title>
-<meta name="description" content="Andreu Plana Joya researches autonomous driving, global planning and world action models at the Computer Vision Center.">
+<title>Andreu P. Joya | Autonomous Driving Research</title>
+<meta name="description" content="Andreu P. Joya researches autonomous driving, global planning and world action models at the Computer Vision Center.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--bg:#0b1115;--ink:#f2f7f5;--muted:#a9b9ba;--line:#25373a;--mint:#8af5c8;--panel:#101b20}
@@ -53,11 +53,22 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
   .motion-reveals .reveal { opacity: 1; transform: none; transition: none; }
   .card, header nav a { transition: none; }
 }
+
+.award img { flex-shrink: 0; }
+.award .government-logo { width: 76px; height: auto; background: transparent; }
+.award .foundation-logo { object-fit: cover; background: transparent; }
+.timeline li { grid-template-columns: minmax(8rem, 13rem) 56px minmax(0, 1fr); align-items: start; }
+.event-logo { width: 56px; height: 40px; padding: 4px; background: #fff; object-fit: contain; border-radius: .25rem; }
+@media (max-width: 680px) {
+  .timeline li { grid-template-columns: 44px minmax(0, 1fr); gap: .3rem .75rem; }
+  .timeline li > .date { grid-column: 2; }
+  .event-logo { grid-column: 1; grid-row: 1 / span 2; width: 44px; height: 36px; }
+}
 </style>
 </head>
 <body>
 <div class="ambient" aria-hidden="true"></div>
-<header><div class="wrap"><a class="wordmark" href="#top">Andreu Plana Joya</a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#awards">Awards</a><a href="#events">Events</a><a href="#projects">Projects</a></nav></div></header>
+<header><div class="wrap"><a class="wordmark" href="#top">Andreu P. Joya</a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#awards">Awards</a><a href="#events">Events</a><a href="#projects">Projects</a></nav></div></header>
 <main id="top">
 <section class="hero" aria-labelledby="headline"><canvas id="road" aria-hidden="true"></canvas><div class="wrap">
 <div class="tag">Autonomous driving research</div>
@@ -66,27 +77,26 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 <div class="links"><a href="https://github.com/aandreu7">GitHub</a><a href="https://www.linkedin.com/in/andreu-p/">LinkedIn</a><a href="mailto:aplana@cvc.uab.cat">Email</a></div>
 </div></section>
 <section class="band" id="research"><div class="wrap"><h2>Research</h2><div class="grid">
-<article class="card"><div class="tag">Planning Algorithms</div><h3>Leveraging Large Vision Models for the Global Planning Task in Autonomous Driving</h3><p>We benchmark vision-based global route planning in CARLA when road closures are visible to cameras but missing from the map. Our VLA trained by imitation learning reached up to 68.42% success, beating CARLA’s graph-based planner, which reached 21.05%.</p><p class="result">Turn off Google Maps, All you need is Vision</p></article>
+<article class="card"><div class="tag">Planning Algorithms</div><h3>Leveraging Large Vision Models for the Global Planning Task in Autonomous Driving</h3><p>We benchmark vision-based global route planning in CARLA when road closures are visible to cameras but missing from the map. Our VLA trained by imitation learning reached up to 68.42% success, beating CARLA’s graph-based planner, which reached 21.05%.</p><p class="result">Turn off Google Maps, All you need is Vision</p><a class="button" href="https://chatgpt.com/library?file_id=libfile_ccd2e64a23688191b65caf2f7a082ec5&amp;account_id=personal" target="_blank" rel="noopener">View PDF</a></article>
 <article class="card"><div class="tag">Current research</div><h3>World Action Models</h3><p class="result">Think about the future to reason in the present.</p><p>I’m exploring how energy-based world action models can help a driving agent anticipate what might happen under different actions and use those predictions to decide what to do next.</p></article>
 </div></div></section>
 <section class="band" id="awards"><div class="wrap"><h2>Awards &amp; fellowships</h2><div class="grid">
 <article class="card award"><img src="https://pbs.twimg.com/profile_images/1949751737415327744/lvJgGma9_400x400.jpg" alt="Computer Vision Center logo" loading="lazy"><div><div class="date">2025 · 2026</div><h3>CVC Research Fellowships</h3><p>Elena Maseras Fellowship (2025) and Maria Capdevila Fellowship (2026).</p></div></article>
 <article class="card award"><img src="https://www.cerdanyola.info/storage/posts/June2023/JjeOM7Fi1b5SO5FNbqY8.jpg" alt="Universitat Autònoma de Barcelona logo" loading="lazy"><div><div class="date">2026</div><h3>Third-highest graduating academic record</h3><p>School of Engineering, Universitat Autònoma de Barcelona.</p></div></article>
-<article class="card award"><img src="https://cdn.bsky.app/img/avatar/plain/did%3Aplc%3A7vbq3xvi2fa3juj7szmlcvqu/bafkreie66gi2xghgtvlt4z72vvborx2lc5mcdvl5hvuxolfjvdcrpnujka%40jpeg" alt="Spanish Ministry of Education logo" loading="lazy"><div><div class="date">2023 · 2024 · 2026</div><h3>Academic Excellence Scholarships</h3><p>Three awards from Spain’s Ministry of Education.</p></div></article>
-<article class="card award"><img src="https://www.caixaenginyers.com/documents/1584187/664567424/Idees-innovadores-CAT.jpg/67c2ffa2-2d62-be16-0482-4c6a3766dbbd?t=1681792387039" alt="Fundació Caixa Enginyers" loading="lazy"><div><h3>Fundación Caja de Ingenieros</h3><p>Recognition for one of the top academic records in Engineering at UAB.</p></div></article>
+<article class="card award"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Gobierno_de_Espa%C3%B1a.svg" alt="Gobierno de España" class="government-logo" loading="lazy"><div><div class="date">2023 · 2024 · 2026</div><h3>Academic Excellence Scholarships</h3><p>Three awards from Spain’s Ministry of Education.</p></div></article>
+<article class="card award"><img src="https://www.caixaenginyers.com/documents/1584187/664567424/Idees-innovadores-CAT.jpg/67c2ffa2-2d62-be16-0482-4c6a3766dbbd?t=1681792387039" alt="Fundació Caixa d’Enginyers" class="foundation-logo" loading="lazy"><div><h3>Fundació Caixa d’Enginyers</h3><p>Recognition for one of the top academic records in Engineering.</p></div></article>
 </div></div></section>
 <section class="band" id="events"><div class="wrap"><h2>Events &amp; milestones</h2><ul class="timeline">
-<li><span class="date">November 2026</span><div><strong>Computer Science graduation</strong><p>Universitat Autònoma de Barcelona.</p></div></li>
-<li><span class="date">October 2026–June 2027</span><div><strong>MSc in Computer Vision</strong><p>Universitat Autònoma de Barcelona · In progress.</p></div></li>
-<li><span class="date">September 2026</span><div><strong>Summer School on Autonomous Driving</strong><p>ELLIS Unit Barcelona · Presented my research and discussed it with fellow participants.</p></div></li>
-<li><span class="date">June 2026</span><div><strong>Summer School on Robotic Manipulation: Foundations to Frontiers</strong><p>CIIRC, Czech Technical University in Prague.</p></div></li>
-<li><span class="date">March 2026</span><div><strong>MWC Barcelona</strong><p>Attended Mobile World Congress.</p></div></li>
-<li><span class="date">December 2025</span><div><strong>Introduction to Deep Learning for PhD Students</strong><p>Hands-on seminar at the Computer Vision Center.</p></div></li>
-<li><span class="date">September 2025–present</span><div><strong>Research fellowship in autonomous driving</strong><p>ADAS Group, Computer Vision Center.</p></div></li>
-<li><span class="date">2025</span><div><strong>Deep Learning Specialization</strong><p>Coursera.</p></div></li>
-<li><span class="date">2025</span><div><strong>NASA Space Apps Challenge</strong><p>Developed ExoFinder, a machine learning and visualization prototype for exoplanet detection.</p></div></li>
-<li><span class="date">2022–2026</span><div><strong>BSc in Computer Engineering</strong><p>Universitat Autònoma de Barcelona · GPA 9.18/10 · Thesis on route planning with VLMs, 10/10.</p></div></li>
-<li><span class="date">Before university</span><div><strong>Exoplanet astronomy at the Observatori Astronòmic de Sabadell</strong><p>Studied exoplanets and carried out my high-school research project at the observatory. Grade: 10/10.</p></div></li>
+<li><span class="date">October 2026–June 2027</span><img class="event-logo" src="https://www.cerdanyola.info/storage/posts/June2023/JjeOM7Fi1b5SO5FNbqY8.jpg" alt="" loading="lazy"><div><strong>MSc in Computer Vision</strong><p>Universitat Autònoma de Barcelona · In progress.</p></div></li>
+<li><span class="date">2022–2026</span><img class="event-logo" src="https://www.cerdanyola.info/storage/posts/June2023/JjeOM7Fi1b5SO5FNbqY8.jpg" alt="" loading="lazy"><div><strong>BSc in Computer Engineering</strong><p>Universitat Autònoma de Barcelona · GPA 9.18/10 · Thesis on route planning with VLMs, 10/10.</p></div></li>
+<li><span class="date">September 2026</span><img class="event-logo" src="https://pages.cvc.uab.es/ssadriving/logos/ellis-logo_barcelona.png" alt="" loading="lazy"><div><strong>Summer School on Autonomous Driving</strong><p>ELLIS Unit Barcelona · Presented my research and discussed it with fellow participants.</p></div></li>
+<li><span class="date">June 2026</span><img class="event-logo" src="https://www.ciirc.cvut.cz/wp-content/uploads/2017/10/logo_CIIRC_en.svg" alt="" loading="lazy"><div><strong>Summer School on Robotic Manipulation: Foundations to Frontiers</strong><p>CIIRC, Czech Technical University in Prague.</p></div></li>
+<li><span class="date">March 2026</span><img class="event-logo" src="https://www.mwcbarcelona.com/cdn-cgi/image/f=auto,w=180/apple-touch-icon.png" alt="" loading="lazy"><div><strong>MWC Barcelona</strong><p>Attended Mobile World Congress.</p></div></li>
+<li><span class="date">December 2025</span><img class="event-logo" src="https://pages.cvc.uab.es/ssadriving/logos/CVC-logo-eng-1-scaled.png" alt="" loading="lazy"><div><strong>Introduction to Deep Learning for PhD Students</strong><p>Hands-on seminar at the Computer Vision Center.</p></div></li>
+<li><span class="date">September 2025–present</span><img class="event-logo" src="https://pages.cvc.uab.es/ssadriving/logos/CVC-logo-eng-1-scaled.png" alt="" loading="lazy"><div><strong>Research fellowship in autonomous driving</strong><p>ADAS Group, Computer Vision Center.</p></div></li>
+<li><span class="date">2025</span><img class="event-logo" src="https://d3njjcbhbojbot.cloudfront.net/web/images/favicons/apple-touch-icon-v2-72x72.png" alt="" loading="lazy"><div><strong>Deep Learning Specialization</strong><p>Coursera.</p></div></li>
+<li><span class="date">2025</span><img class="event-logo" src="https://assets.spaceappschallenge.org/media/images/NASA_logo.width-580.png" alt="" loading="lazy"><div><strong>NASA Space Apps Challenge</strong><p>Developed ExoFinder, a machine learning and visualization prototype for exoplanet detection.</p></div></li>
+<li><span class="date">Before university</span><img class="event-logo" src="https://astrosabadell.org/templates/astrosabadell_j3x_v9/images/logo-2099352692.png" alt="" loading="lazy"><div><strong>Exoplanet astronomy at the Observatori Astronòmic de Sabadell</strong><p>Studied exoplanets and carried out my high-school research project at the observatory. Grade: 10/10.</p></div></li>
 </ul></div></section>
 <section class="band projects" id="projects"><div class="wrap"><h2>Selected projects</h2><div class="grid">
 <article class="card"><div class="tag">Lately</div><h3><a href="https://github.com/aandreu7/Robograpper">Robograpper</a></h3><p>Autonomous robotic harvesting from two RGB-D views in Isaac Sim.</p></article>
@@ -96,7 +106,7 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 <h3><a href="https://github.com/aandreu7/ExoFinder">ExoFinder</a></h3><p>An interactive web app for exploring exoplanet detections, built for the NASA Space Apps Challenge.</p>
 </article></div></div></section>
 </main>
-<footer><div class="wrap"><span>Andreu Plana Joya</span><a href="mailto:aplana@cvc.uab.cat">aplana@cvc.uab.cat</a></div></footer>
+<footer><div class="wrap"><span>Andreu P. Joya</span><a href="mailto:aplana@cvc.uab.cat">aplana@cvc.uab.cat</a></div></footer>
 <script>
 const canvas = document.querySelector('#road');
 const context = canvas.getContext('2d');
