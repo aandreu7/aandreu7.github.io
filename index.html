@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Andreu Plana Joya --- AI Researcher</title>
-<meta name="description" content="Andreu P.J. researches autonomous driving, global planning and world action models at the Computer Vision Center.">
+<meta name="description" content="Andreu Plana Joya researches autonomous driving, global planning and world action models at the Computer Vision Center.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 :root{color-scheme:dark;--bg:#0b1115;--ink:#f2f7f5;--muted:#a9b9ba;--line:#25373a;--mint:#8af5c8;--panel:#101b20}
@@ -77,7 +77,7 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 </head>
 <body>
 <div class="ambient" aria-hidden="true"></div>
-<header><div class="wrap"><a class="wordmark" href="#top">Andreu P.J.</a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#awards">Awards</a><a href="#events">Events</a><a href="#projects">Projects</a></nav></div></header>
+<header><div class="wrap"><a class="wordmark" href="#top">Andreu Plana Joya</a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#projects">Projects</a><a href="#awards">Awards</a><a href="#events">Events</a></nav></div></header>
 <main id="top">
 <section class="hero" aria-labelledby="headline"><canvas id="road" aria-hidden="true"></canvas><div class="wrap">
 <div class="tag">Autonomous Driving researcher</div>
@@ -86,9 +86,22 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 <div class="links"><a href="https://github.com/aandreu7">GitHub</a><a href="https://www.linkedin.com/in/andreu-p/">LinkedIn</a><a href="mailto:aplana@cvc.uab.cat">Email</a></div>
 </div></section>
 <section class="band" id="research"><div class="wrap"><h2>Research</h2><div class="grid">
-<article class="card"><div class="tag">Planning Algorithms</div><h3>Leveraging Large Vision Models for the Global Planning Task in Autonomous Driving</h3><p>We benchmark vision-based global route planning in CARLA when road closures are visible to cameras but missing from the map. Our VLA trained by imitation learning reached up to 68.42% success, beating CARLA’s graph-based planner, which reached 21.05%.</p><p class="result">Turn off Google Maps, All you need is Vision</p></article>
-<article class="card"><div class="tag">Current research</div><h3>World Action Models</h3><p class="result">Think about the future to reason in the present.</p><p>I’m exploring how energy-based world action models can help a driving agent anticipate what might happen under different actions and use those predictions to decide what to do next.</p></article>
+<article class="card"><div class="tag">Planning Algorithms</div><h3>Leveraging Large Vision Models for the Global Planning Task in Autonomous Driving</h3><p>We benchmark vision-based global route planning in CARLA when road closures are visible to cameras but missing from the map. Our VLA trained by imitation learning reached up to <strong>68.42% success</strong>, beating CARLA’s graph-based planner, which reached <strong>21.05%</strong>.</p><p class="result">Turn off Google Maps, All you need is Vision</p></article>
+<article class="card"><div class="tag">World Modeling</div><h3>Driving with a JEPA</h3><p class="result">Think about the future to reason in the present.</p><p>I’m exploring how energy-based world action models can help a driving agent anticipate what might happen under different actions and use those predictions to decide what to do next.</p></article>
 </div></div></section>
+<section class="band projects" id="projects"><div class="wrap"><h2>Selected projects</h2><div class="grid">
+<section class="recent" aria-labelledby="lately">
+<h3 id="lately">Lately</h3>
+<div class="grid">
+<article class="card demo"><video src="media/leroboracer.mp4" poster="media/leroboracer.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="The car's camera on a track it has never seen, with the plans it samples and the one it chooses drawn on the floor"></video><h4><a href="https://aandreu7.github.io/LeRoboracer/">LeRoboracer</a></h4><p>A latent world model (LeWM) drives a small race car in Gazebo with a single camera. It imagines where each plan would lead and picks the one that gets closest to its goal.</p><p class="caption">On a track it has never seen, at 2× speed. Green is the plan it chooses.</p><div class="links"><a href="https://aandreu7.github.io/LeRoboracer/">Project page</a><a href="https://github.com/aandreu7/LeRoboracer">Code</a></div></article>
+<article class="card demo"><video src="media/robograpper.mp4" poster="media/robograpper.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="A Franka Panda arm picks six tomatoes from a plant and drops them into a blue basket"></video><h4><a href="https://github.com/aandreu7/Robograpper">Robograpper</a></h4><p>Autonomous robotic harvesting from two RGB-D views in Isaac Sim. A Franka Panda arm finds each tomato, picks it and drops it into a basket.</p><p class="caption">One full harvest, 6 of 6 tomatoes, at 8× speed.</p><div class="links"><a href="https://github.com/aandreu7/Robograpper">Code</a></div></article>
+</div>
+</section>
+<article class="card earlier"><div class="tag">Before Claude Code revolution</div>
+<h3><a href="https://github.com/aandreu7/MyHealthKit">MyHealthKit</a></h3><p>A physical medical robot with LiDAR mapping and autonomous navigation.</p>
+<h3><a href="https://github.com/aandreu7/Gravity-Sphere">Gravity Sphere</a></h3><p>A 3D educational game with a level editor, built in C++ and OpenGL.</p>
+<h3><a href="https://github.com/aandreu7/ExoFinder">ExoFinder</a></h3><p>An interactive web app for exploring exoplanet detections, built for the NASA Space Apps Challenge.</p>
+</article></div></div></section>
 <section class="band" id="awards"><div class="wrap"><h2>Awards &amp; fellowships</h2><div class="grid">
 <article class="card award"><img src="https://pbs.twimg.com/profile_images/1949751737415327744/lvJgGma9_400x400.jpg" alt="Computer Vision Center logo" loading="lazy"><div><div class="date">2025 · 2026</div><h3>CVC Research Fellowships</h3><p>Elena Maseras Fellowship (2025) and Maria Capdevila Fellowship (2026).</p></div></article>
 <article class="card award"><img src="https://www.cerdanyola.info/storage/posts/June2023/JjeOM7Fi1b5SO5FNbqY8.jpg" alt="Universitat Autònoma de Barcelona logo" loading="lazy"><div><div class="date">2026</div><h3>Third-highest graduating academic record</h3><p>School of Engineering, Universitat Autònoma de Barcelona.</p></div></article>
@@ -107,21 +120,8 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 <li><span class="date">2025</span><img class="event-logo" src="https://assets.spaceappschallenge.org/media/images/NASA_logo.width-580.png" alt="" loading="lazy"><div><strong>NASA Space Apps Challenge</strong><p>Developed ExoFinder, a machine learning and visualization prototype for exoplanet detection.</p></div></li>
 <li><span class="date">Before university</span><img class="event-logo" src="https://astrosabadell.org/templates/astrosabadell_j3x_v9/images/logo-2099352692.png" alt="" loading="lazy"><div><strong>Exoplanet astronomy at the Observatori Astronòmic de Sabadell</strong><p>Studied exoplanets and carried out my high-school research project at the observatory. Grade: 10/10.</p></div></li>
 </ul></div></section>
-<section class="band projects" id="projects"><div class="wrap"><h2>Selected projects</h2><div class="grid">
-<section class="recent" aria-labelledby="lately">
-<h3 id="lately">Lately</h3>
-<div class="grid">
-<article class="card demo"><video src="media/leroboracer.mp4" poster="media/leroboracer.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="The car's camera on a track it has never seen, with the plans it samples and the one it chooses drawn on the floor"></video><h4><a href="https://aandreu7.github.io/LeRoboracer/">LeRoboracer</a></h4><p>A latent world model (LeWM) drives a small race car in Gazebo with a single camera. It imagines where each plan would lead and picks the one that gets closest to its goal.</p><p class="caption">On a track it has never seen, at 2× speed. Green is the plan it chooses.</p><div class="links"><a href="https://aandreu7.github.io/LeRoboracer/">Project page</a><a href="https://github.com/aandreu7/LeRoboracer">Code</a></div></article>
-<article class="card demo"><video src="media/robograpper.mp4" poster="media/robograpper.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="A Franka Panda arm picks six tomatoes from a plant and drops them into a blue basket"></video><h4><a href="https://github.com/aandreu7/Robograpper">Robograpper</a></h4><p>Autonomous robotic harvesting from two RGB-D views in Isaac Sim. A Franka Panda arm finds each tomato, picks it and drops it into a basket.</p><p class="caption">One full harvest, 6 of 6 tomatoes, at 8× speed.</p><div class="links"><a href="https://github.com/aandreu7/Robograpper">Code</a></div></article>
-</div>
-</section>
-<article class="card earlier"><div class="tag">Before Claude Code changed everything</div>
-<h3><a href="https://github.com/aandreu7/MyHealthKit">MyHealthKit</a></h3><p>A physical medical robot with LiDAR mapping and autonomous navigation.</p>
-<h3><a href="https://github.com/aandreu7/Gravity-Sphere">Gravity Sphere</a></h3><p>A 3D educational game with a level editor, built in C++ and OpenGL.</p>
-<h3><a href="https://github.com/aandreu7/ExoFinder">ExoFinder</a></h3><p>An interactive web app for exploring exoplanet detections, built for the NASA Space Apps Challenge.</p>
-</article></div></div></section>
 </main>
-<footer><div class="wrap"><span>Andreu P.J.</span><a href="mailto:aplana@cvc.uab.cat">aplana@cvc.uab.cat</a></div></footer>
+<footer><div class="wrap"><span>Andreu Plana Joya</span><a href="mailto:aplana@cvc.uab.cat">aplana@cvc.uab.cat</a></div></footer>
 <script>
 const canvas = document.querySelector('#road');
 const context = canvas.getContext('2d');
