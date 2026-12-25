@@ -54,6 +54,12 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
   .card, header nav a { transition: none; }
 }
 
+.projects .grid { align-items: stretch; }
+.demo { display: flex; flex-direction: column; }
+.demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin-bottom: 1.1rem; background: #0b1115; border-radius: .3rem; }
+.demo .caption { font-size: .88rem; margin-top: 0; }
+.demo .links { margin-top: auto; }
+.earlier { grid-column: 1 / -1; }
 .award img { flex-shrink: 0; }
 .award .government-logo { width: 76px; height: auto; background: transparent; }
 .award .foundation-logo { object-fit: cover; background: transparent; }
@@ -99,8 +105,9 @@ header nav a:hover, header nav a:focus-visible { color: var(--mint); }
 <li><span class="date">Before university</span><img class="event-logo" src="https://astrosabadell.org/templates/astrosabadell_j3x_v9/images/logo-2099352692.png" alt="" loading="lazy"><div><strong>Exoplanet astronomy at the Observatori Astronòmic de Sabadell</strong><p>Studied exoplanets and carried out my high-school research project at the observatory. Grade: 10/10.</p></div></li>
 </ul></div></section>
 <section class="band projects" id="projects"><div class="wrap"><h2>Selected projects</h2><div class="grid">
-<article class="card"><div class="tag">Lately</div><h3><a href="https://github.com/aandreu7/Robograpper">Robograpper</a></h3><p>Autonomous robotic harvesting from two RGB-D views in Isaac Sim.</p></article>
-<article class="card"><div class="tag">Before Claude Code changed everything</div>
+<article class="card demo"><video src="media/leroboracer.mp4" poster="media/leroboracer.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="The car's camera on a track it has never seen, with the plans it samples and the one it chooses drawn on the floor"></video><div class="tag">Lately</div><h3><a href="https://aandreu7.github.io/LeRoboracer/">LeRoboracer</a></h3><p>A latent world model (LeWM) drives a small race car in Gazebo with a single camera. It imagines where each plan would lead and picks the one that gets closest to its goal.</p><p class="caption">On a track it has never seen, at 2× speed. Green is the plan it chooses.</p><div class="links"><a href="https://aandreu7.github.io/LeRoboracer/">Project page</a><a href="https://github.com/aandreu7/LeRoboracer">Code</a></div></article>
+<article class="card demo"><video src="media/robograpper.mp4" poster="media/robograpper.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="A Franka Panda arm picks six tomatoes from a plant and drops them into a blue basket"></video><div class="tag">Lately</div><h3><a href="https://github.com/aandreu7/Robograpper">Robograpper</a></h3><p>Autonomous robotic harvesting from two RGB-D views in Isaac Sim. A Franka Panda arm finds each tomato, picks it and drops it into a basket.</p><p class="caption">One full harvest, 6 of 6 tomatoes, at 8× speed.</p><div class="links"><a href="https://github.com/aandreu7/Robograpper">Code</a></div></article>
+<article class="card earlier"><div class="tag">Before Claude Code changed everything</div>
 <h3><a href="https://github.com/aandreu7/MyHealthKit">MyHealthKit</a></h3><p>A physical medical robot with LiDAR mapping and autonomous navigation.</p>
 <h3><a href="https://github.com/aandreu7/Gravity-Sphere">Gravity Sphere</a></h3><p>A 3D educational game with a level editor, built in C++ and OpenGL.</p>
 <h3><a href="https://github.com/aandreu7/ExoFinder">ExoFinder</a></h3><p>An interactive web app for exploring exoplanet detections, built for the NASA Space Apps Challenge.</p>
@@ -168,6 +175,17 @@ if ('IntersectionObserver' in window && !reducedMotion.matches) {
     revealObserver.observe(item);
   });
   document.documentElement.classList.add('motion-reveals');
+}
+// Demo videos load and play only while they are on screen.
+const demos = document.querySelectorAll('.demo video');
+if ('IntersectionObserver' in window && !reducedMotion.matches) {
+  const demoObserver = new IntersectionObserver((entries) => {
+    for (const {target, isIntersecting} of entries) {
+      if (isIntersecting) target.play().catch(() => {});
+      else target.pause();
+    }
+  }, {threshold: .35});
+  demos.forEach((video) => demoObserver.observe(video));
 }
 const navigationHeader = document.querySelector('header');
 if ('ResizeObserver' in window) {
